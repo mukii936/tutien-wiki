@@ -15,7 +15,9 @@ npm run preview  # xem bản đã build
 
 ## Đưa lên mạng
 
-`npm run build` rồi đưa thư mục `dist/` lên bất kỳ dịch vụ trang tĩnh nào (Cloudflare Pages, GitHub Pages, Netlify…). Wiki dùng đường dẫn dạng `#/trang` và `base: './'`, nên đặt ở thư mục con cũng chạy, không cần cấu hình chuyển hướng.
+Bản đang chạy: https://mukii936.github.io/tutien-wiki/ (GitHub Pages, phục vụ từ nhánh `gh-pages`). Để cập nhật, chạy `npm run deploy`: lệnh này build rồi đẩy `dist/` lên nhánh `gh-pages`. Mã nguồn thì đẩy lên nhánh `main` bằng `git push` như thường.
+
+Muốn dùng nơi khác: `npm run build` rồi đưa thư mục `dist/` lên bất kỳ dịch vụ trang tĩnh nào (Cloudflare Pages, GitHub Pages, Netlify…). Wiki dùng đường dẫn dạng `#/trang` và `base: './'`, nên đặt ở thư mục con cũng chạy, không cần cấu hình chuyển hướng.
 
 ## Cấu trúc
 
