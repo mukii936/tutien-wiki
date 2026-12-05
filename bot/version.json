@@ -1,0 +1,7 @@
+{
+  "version": "5.4.7",
+  "sha256": "64cd4fb4d963caa2219d8aec2cfa7f07382552850486622a684d5f36a24d2b62",
+  "size": 481717,
+  "at": "2026-12-05T07:32:53.776Z",
+  "notes": "5.4.7: tự bán đồ thừa chạy lại (bấm hộp xác nhận bán của game, bán cả khi không thiếu linh thạch), giá bán theo giá thật của game"
+}
