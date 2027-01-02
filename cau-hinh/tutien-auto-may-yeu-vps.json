@@ -1,0 +1,26 @@
+{
+  "app": "tutien-auto",
+  "version": "5.4.24",
+  "note": "Cho VPS / cloud phone / máy yếu: tắt các thứ vẽ thêm trên màn hình, chạy cả khi tab ẩn, tự tải lại khi game treo. Không đổi cách farm.",
+  "exportedAt": "2026-12-15T11:38:57.868Z",
+  "cfg": {
+    "bgRun": true,
+    "watchdog": true,
+    "hpText": false,
+    "miniPlayers": false,
+    "statusNote": false,
+    "netNote": false,
+    "alerts": true
+  },
+  "profiles": {
+    "Máy Yếu VPS": {
+      "bgRun": true,
+      "watchdog": true,
+      "hpText": false,
+      "miniPlayers": false,
+      "statusNote": false,
+      "netNote": false,
+      "alerts": true
+    }
+  }
+}
